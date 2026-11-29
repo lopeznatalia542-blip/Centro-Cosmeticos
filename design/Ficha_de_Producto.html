@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#faf8ff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'inverse-on-surface': '#eef0ff', 'surface-container-low': '#f2f3ff', 'surface-container-high': '#e2e7ff', 'surface-bright': '#faf8ff', 'secondary-fixed-dim': '#91db2a', 'inverse-surface': '#283044', 'inverse-primary': '#d0bcff', 'outline-variant': '#cbc3d7', 'on-secondary-container': '#457000', 'tertiary-container': '#a76500', 'error': '#ba1a1a', 'on-tertiary-fixed': '#2c1700', 'surface-tint': '#6d3bd7', 'on-primary-container': '#fffbff', 'on-error-container': '#93000a', 'on-secondary-fixed': '#102000', 'on-tertiary-fixed-variant': '#673d00', 'background': '#faf8ff', 'surface-container-lowest': '#ffffff', 'surface-variant': '#dae2fd', 'tertiary-fixed-dim': '#ffb869', 'primary-fixed': '#e9ddff', 'on-tertiary-container': '#fffbff', 'on-secondary-fixed-variant': '#304f00', 'surface': '#faf8ff', 'error-container': '#ffdad6', 'on-error': '#ffffff', 'on-surface-variant': '#494454', 'on-primary-fixed-variant': '#5516be', 'surface-dim': '#d2d9f4', 'secondary-container': '#acf847', 'primary': '#6b38d4', 'tertiary-fixed': '#ffdcbb', 'on-secondary': '#ffffff', 'on-tertiary': '#ffffff', 'tertiary': '#855000', 'surface-container-highest': '#dae2fd', 'surface-container': '#eaedff', 'on-primary-fixed': '#23005c', 'secondary': '#416900', 'on-surface': '#131b2e', 'primary-fixed-dim': '#d0bcff', 'secondary-fixed': '#acf847', 'outline': '#7b7486', 'on-background': '#131b2e', 'primary-container': '#8455ef', 'on-primary': '#ffffff' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-xl': '2.5rem', 'gutter-mobile': '0.75rem', 'space-sm': '0.5rem', 'space-md': '1rem', 'space-lg': '1.5rem', 'margin': '3rem', 'margin-mobile': '1rem', 'gutter': '1.5rem', 'space-xs': '0.25rem' }, fontFamily: { 'display-lg': ['Epilogue'], 'display-lg-mobile': ['Epilogue'], 'title-md': ['Plus Jakarta Sans'], 'headline-md': ['Epilogue'], 'headline-lg-mobile': ['Epilogue'], 'label-md': ['Plus Jakarta Sans'], 'label-sm': ['Plus Jakarta Sans'], 'title-lg': ['Plus Jakarta Sans'], 'body-md': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'], 'headline-sm': ['Epilogue'], 'body-sm': ['Plus Jakarta Sans'], 'headline-lg': ['Epilogue'] }, fontSize: { 'display-lg': ['3.5rem', { lineHeight: '4rem', letterSpacing: '-0.03em', fontWeight: '600' }], 'display-lg-mobile': ['2.25rem', { lineHeight: '2.75rem', letterSpacing: '-0.02em', fontWeight: '600' }], 'title-md': ['1rem', { lineHeight: '1.5rem', letterSpacing: '0.01em', fontWeight: '600' }], 'headline-md': ['1.5rem', { lineHeight: '2rem', letterSpacing: '-0.01em', fontWeight: '600' }], 'headline-lg-mobile': ['1.75rem', { lineHeight: '2.25rem', letterSpacing: '-0.01em', fontWeight: '600' }], 'label-md': ['0.75rem', { lineHeight: '1rem', letterSpacing: '0.06em', fontWeight: '700' }], 'label-sm': ['0.6875rem', { lineHeight: '0.875rem', letterSpacing: '0.08em', fontWeight: '700' }], 'title-lg': ['1.125rem', { lineHeight: '1.5rem', letterSpacing: '0em', fontWeight: '600' }], 'body-md': ['0.9375rem', { lineHeight: '1.5rem', letterSpacing: '0.01em', fontWeight: '400' }], 'body-lg': ['1.125rem', { lineHeight: '1.75rem', letterSpacing: '0em', fontWeight: '400' }], 'headline-sm': ['1.25rem', { lineHeight: '1.75rem', letterSpacing: '0em', fontWeight: '600' }], 'body-sm': ['0.8125rem', { lineHeight: '1.25rem', letterSpacing: '0.01em', fontWeight: '400' }], 'headline-lg': ['2.25rem', { lineHeight: '2.75rem', letterSpacing: '-0.02em', fontWeight: '600' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0"><button aria-label="Volver" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span></button><img alt="Lumina Pro Beauty Logo" class="h-7 w-auto object-contain hidden xs:block" src="https://lh3.googleusercontent.com/aida/ALJJyrD2RUeBY07Mk-n0n9AiOV8DGJX2pgPsxftRyLGpnWOdt7lH6KmbIvH-aorC2Fb_Cxwkq2eGxPozC1ywOcx_nh8jK2ilrSFqkMKPxoTXsz3We6NOk3c8ERs-FR-wYin2B7QpKNtVJjP0SoEwdFwWWNBAA432YMXL5xwHk0ZLvw3w_w7UhjDUQs_1FY5zUU0CRJ1ikfDrQgHIjTs8ssQpIl4ZNzyggrxz9wdc1_TD-zaa"/><h1 class="font-title-lg text-title-lg text-on-surface truncate">Detalle De Producto</h1></div><div class="flex items-center justify-end gap-space-xs"><button aria-label="Buscar" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo11HBnc-RBse21qqPUUYKIexva-h-Jh6ia8v9gOTz5k8BIDE2HjE354efpt4JODQ-cIG-UjP1t3Kt9Ytn6M-Tz3IT71Olsnp5p2H6bSfEXiZ-QjKl3jJmBrCcZT5SSK2IRGRlM0lyGCvHO2FuH9dK-mn2MCF5s3s2uT282DT2x23wpAL1xvrJfPs6MK79qTM5A_Lq7tYxmT8zmPfuGrPjg8EZW-7b0czq2ylZvnqE"/></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-10">
+<!-- Micro Toast Notification for Wishlist/Share feedback -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-50 px-space-md py-space-xs rounded-full bg-inverse-surface text-inverse-on-surface text-body-sm font-body-sm shadow-xl transition-all duration-300 opacity-0 pointer-events-none translate-y-2 flex items-center gap-space-xs" id="toast-feedback">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed" id="toast-icon">check_circle</span>
+<span id="toast-text">Acción completada</span>
+</div>
+<!-- Sub-action contextual bar (Sharing & Bookmarking) -->
+<section class="px-margin-mobile pt-space-sm pb-space-xs flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">B2B Pro Catalog</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Compartir ficha" class="w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-transform active:scale-95 shadow-sm" id="btn-share" type="button">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+<button aria-label="Guardar en favoritos" class="w-10 h-10 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface flex items-center justify-center transition-transform active:scale-95 shadow-sm" id="btn-fav" type="button">
+<span class="material-symbols-outlined text-[20px]" id="fav-icon">favorite_border</span>
+</button>
+</div>
+</section>
+<!-- Interactive Visual Gallery Showcase -->
+<section class="px-margin-mobile mt-space-xs">
+<div class="relative w-full rounded-xl bg-surface-container-lowest overflow-hidden shadow-md">
+<!-- Main Photo Display -->
+<div class="relative w-full aspect-square flex items-center justify-center overflow-hidden bg-surface-container-low transition-all duration-300" id="main-gallery-view">
+<img alt="Plex Pro 500ml Envase Principal" class="w-full h-full object-cover transition-opacity duration-300" data-alt="Close-up luxury minimalist aesthetic packaging of Plex Pro Hair Treatment bottle in an architectural pristine salon environment with soft lilac lighting and clean glass reflections, studio product photography" id="active-gallery-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDrzXXx8BtysuzYKpNeoDPq_PjbQOPIW1Up7U4R9PU1Afff12IYIS3QaeMhllP6tGm6NW64RBrQ6uDdmbWeLVzl6kLEx7qC27Ce1zDhS2Xh36t7q0Wfo2gq3unknXMDe-pc52P2uNZUS4TyG9rvEDkFd80CiC8BRZfoPYiyAuylzM83Fj8xegesWBXeJjjxMBWhoFwpHspNQ8ZZW6t9ZCC5GpSsMpHPcpAFaghNZ0u"/>
+<!-- Live Batch badge watermark -->
+<div class="absolute top-space-sm left-space-sm px-space-sm py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed animate-ping"></span>
+<span class="w-2 h-2 rounded-full bg-secondary absolute"></span>
+<span class="font-label-sm text-label-sm text-on-surface tracking-wide uppercase">Lote Calificado</span>
+</div>
+<!-- Zoom Cue -->
+<div class="absolute bottom-space-sm right-space-sm px-space-sm py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">verified</span>
+<span>Grado Salón</span>
+</div>
+</div>
+<!-- Thumbnail Selector Row -->
+<div class="p-space-sm bg-surface-container-lowest flex items-center gap-space-sm overflow-x-auto">
+<button class="thumb-btn relative flex-shrink-0 w-16 h-16 rounded-lg overflow-hidden bg-surface-container-high transition-all p-0.5 ring-offset-2 ring-primary ring-2" data-index="0" onclick="setMainImage(0, 'https://lh3.googleusercontent.com/placeholder-1', 'Envase Premium Plex Pro')" type="button">
+<img alt="Miniatura Envase" class="w-full h-full object-cover rounded-md" data-alt="Plex Pro 500ml professional luxury packaging bottle on marble surface with soft daylight studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxZ-Pvx7VCetDP-kJ6QeNGcc6ng1Wd3hTeRo7dUn9PQtVQbkaEE2FNUt7CSwROammGjLTNiHtNhsMStKQ-YQ0LdCRuZ9ePHACFEaZReYVKch0jwx1ug4GVEznnKpbt1NoymqiPBFk6lT4GLJw1eOEkGjegO6TC4xzO47gktLRyWv33byEDefvxhPmGG6em5KzAtVXSE6Zts-gJcBcWlyX2JDzVOXl3n9As9xOVef15"/>
+</button>
+<button class="thumb-btn relative flex-shrink-0 w-16 h-16 rounded-lg overflow-hidden bg-surface-container-high transition-all p-0.5 ring-offset-2" data-index="1" onclick="setMainImage(1, 'https://lh3.googleusercontent.com/placeholder-2', 'Textura cremosa rica Plex Pro')" type="button">
+<img alt="Miniatura Textura" class="w-full h-full object-cover rounded-md" data-alt="Extreme macro shot of dense pearlescent restorative hair cream texture swatch with delicate silky ripples and micro-bubbles, clinical aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmthf2ddfp_fgjwO4W-H1ehzxDfSnOVqp3BXgieO8pNq9_NCscOxqRCuTqUX2z4HAacm3EWhesAlSrAq64m4NtWjpMl_tiNsRo-HDeztB0vR0fUkC1HAKG0auxYt0z1KfcV7FI6wHk9Oh4WgWRWW3xgHJHMAVxb7qctFAWxKqxx_Uqxpt52CZIJZBp5Y23lIto1xWFEQhnXr6txlR5_ExIpa6JA9MeOOOvZzDxPvHU"/>
+</button>
+<button class="thumb-btn relative flex-shrink-0 w-16 h-16 rounded-lg overflow-hidden bg-surface-container-high transition-all p-0.5 ring-offset-2" data-index="2" onclick="setMainImage(2, 'https://lh3.googleusercontent.com/placeholder-3', 'Aplicación en salón profesional')" type="button">
+<img alt="Miniatura Aplicación" class="w-full h-full object-cover rounded-md" data-alt="Professional hair stylist gloved hands applying intensive plex treatment evenly to blonde hair strands under high end salon warm rim lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3rfZgM2yS_KUMs40hYYskEHTOLBSTJhd0lYzBWl1Cw2HOoBH6z6HLIggtJo17U8o9cIK39zaWRva211ZYBK6xG3RFdOcX8Si6GvPdhdd64TeD-2qEkwSI3xj5kjwPbqmOT7IDUWn0rBNn9D83KM53xLvCS0s2N-btepGnhLB4SgZ8wGen32A_rBMPN_YqYM1QpHHRjJcGEl6Mc0Vl9LwWvTXfVDxwghn6zlP8lW3x"/>
+</button>
+<button class="thumb-btn relative flex-shrink-0 w-16 h-16 rounded-lg overflow-hidden bg-surface-container-high transition-all p-0.5 ring-offset-2" data-index="3" onclick="setMainImage(3, 'https://lh3.googleusercontent.com/placeholder-4', 'Resultado final de brillo y sedosidad')" type="button">
+<img alt="Miniatura Resultado" class="w-full h-full object-cover rounded-md" data-alt="Shiny healthy flowing brunette hair strand showing mirror-like gloss and smooth fiber cuticles after Plex Pro reconstructive treatment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsY3RXzVLBq7U2p35HwmJBtafxgfEEfPzamj1fC8D7QZVmVi9sxwk2IUIpN14rpDmO6gjoYwblXSv-6i0baTgre6_PdOWuBabQV6BGSHiGRjpPmY_7v0ZfdQA1YpRmfb1_ISL1HgdEyMQCWkpqvr7faqL7Gn-66LxBCRm6ze3txyCakAJgtL3AJelslI96Q86uV_sehNdAf4rVBuS-d1jMAVXUaFZCs0Dbke1_RfbO"/>
+</button>
+</div>
+</div>
+</section>
+<!-- Core Product Identification & Metadata -->
+<section class="px-margin-mobile mt-space-md">
+<!-- Category & SKU tag -->
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm mb-space-xs">
+<span class="flex items-center gap-1 font-body-sm text-body-sm text-primary font-semibold">
+<span>Cuidado Capilar</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Tratamientos</span>
+</span>
+<span class="bg-surface-container-high px-space-xs py-0.5 rounded text-on-surface font-mono text-[11px] font-medium">SKU: LUM-CAP-0482</span>
+</div>
+<!-- Official Brand & Title -->
+<div class="mt-space-xs">
+<span class="font-label-md text-label-md tracking-wider uppercase text-on-surface-variant">Lumina Pro Labs</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mt-0.5 leading-tight">Tratamiento Capilar Reparador Intensivo Plex Pro</h2>
+</div>
+<!-- Pricing Module with B2B Savings -->
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-baseline gap-space-sm flex-wrap">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold tracking-tight" id="display-price">$38.500 COP</span>
+<span class="font-body-md text-body-md text-on-surface-variant line-through" id="display-retail-price">$55.000 COP</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-bold uppercase tracking-wide">
+          -30% Ahorro B2B
+        </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">workspace_premium</span>
+<span>Tarifa mayorista para salones y profesionales verificados.</span>
+</p>
+</div>
+<!-- Real-time Availability Widget -->
+<div class="mt-space-sm p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-3 h-3 rounded-full bg-secondary-fixed shadow-[0_0_8px_#acf847]"></div>
+<div>
+<p class="font-label-md text-label-md text-on-secondary-container uppercase tracking-wide" id="stock-status-text">DISPONIBLE</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant"><span class="font-semibold text-on-surface" id="stock-counter-badge">18 unidades</span> en bodega central</p>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">bolt</span>
+        Despacho 24h
+      </span>
+</div>
+</section>
+<!-- Interactive Variants & Bulk Selectors -->
+<section class="px-margin-mobile mt-space-md flex flex-col gap-space-md">
+<!-- Size / Presentation Variant Chips -->
+<div>
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-title-md text-title-md text-on-surface">Seleccionar Presentación:</span>
+<span class="font-label-md text-label-md text-primary" id="selected-size-label">500ml Profesional</span>
+</div>
+<div class="grid grid-cols-3 gap-space-xs" id="presentation-options">
+<button class="variant-btn p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-center transition-all flex flex-col items-center gap-0.5" onclick="selectVariant(this, '250ml', '$24.900 COP', '$35.500 COP', 3, 'Quedan pocas existencias')" type="button">
+<span class="font-label-md text-label-md text-on-surface">250ml</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Viaje / Muestra</span>
+</button>
+<button class="variant-btn p-space-sm rounded-lg bg-primary-fixed text-on-primary-fixed text-center transition-all flex flex-col items-center gap-0.5 shadow-sm" onclick="selectVariant(this, '500ml', '$38.500 COP', '$55.000 COP', 18, 'DISPONIBLE')" type="button">
+<span class="font-label-md text-label-md font-bold">500ml</span>
+<span class="font-body-sm text-body-sm opacity-90">Salón Pro</span>
+</button>
+<button class="variant-btn p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-center transition-all flex flex-col items-center gap-0.5" onclick="selectVariant(this, '1000ml', '$68.900 COP', '$98.500 COP', 7, 'DISPONIBLE')" type="button">
+<span class="font-label-md text-label-md text-on-surface">1000ml</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Master Refill</span>
+</button>
+</div>
+</div>
+<!-- Stepper Quantity & Volume Cap Selector -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Cantidad Mayorista</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant" id="moq-hint">Máx. disponible: <span id="max-allowed-text">18</span> unid.</span>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container rounded-full p-1">
+<button aria-label="Restar una unidad" class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center active:scale-95 transition-transform disabled:opacity-40" id="btn-qty-minus" onclick="adjustQty(-1)" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="w-10 text-center font-title-lg text-title-lg text-on-surface font-bold select-none" id="qty-input">1</span>
+<button aria-label="Sumar una unidad" class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center active:scale-95 transition-transform" id="btn-qty-plus" onclick="adjustQty(1)" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+<!-- Fast Commerce Action CTAs -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<button class="w-full py-3.5 px-space-md rounded-xl bg-primary text-on-primary font-title-md text-title-md flex items-center justify-center gap-space-sm shadow-md active:scale-[0.98] transition-all" id="btn-add-cart" onclick="handleAddToCart()" type="button">
+<span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+<span id="btn-cart-label">Agregar al Carrito • $38.500</span>
+</button>
+<a class="w-full py-3.5 px-space-md rounded-xl bg-secondary text-on-secondary font-title-md text-title-md flex items-center justify-center gap-space-sm shadow-sm active:scale-[0.98] transition-all" href="https://wa.me/573000000000?text=Hola%20Lumina%20Pro,%20deseo%20comprar%20el%20Tratamiento%20Plex%20Pro%20500ml" id="btn-whatsapp" rel="noopener" target="_blank">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path>
+</svg>
+<span>Comprar Rápido por WhatsApp</span>
+</a>
+</div>
+</section>
+<!-- Accordion Informational Modules -->
+<section class="px-margin-mobile mt-space-lg flex flex-col gap-space-xs">
+<!-- Item 1: Full Description -->
+<div class="rounded-xl bg-surface-container-lowest overflow-hidden shadow-sm">
+<button class="w-full p-space-md flex items-center justify-between text-left" onclick="toggleAccordion('acc-desc', 'icon-desc')" type="button">
+<span class="font-title-md text-title-md text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">menu_book</span>
+          Descripción Completa
+        </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300" id="icon-desc">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md" id="acc-desc">
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Formulado exclusivamente para técnicos capilares y salones de alta exigencia. El <strong>Plex Pro 500ml</strong> actúa mediante enlaces moleculares de bis-aminopropil que reconectan puentes disulfuro degradados por decoloración, alisados o altas temperaturas térmicas. Devuelve resistencia tensil de grado vírgen desde la primera aplicación de 15 minutos en lavacabezas.
+        </p>
+</div>
+</div>
+<!-- Item 2: Features & Benefits -->
+<div class="rounded-xl bg-surface-container-lowest overflow-hidden shadow-sm">
+<button class="w-full p-space-md flex items-center justify-between text-left" onclick="toggleAccordion('acc-benefits', 'icon-benefits')" type="button">
+<span class="font-title-md text-title-md text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">stars</span>
+          Características &amp; Beneficios
+        </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300" id="icon-benefits">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md flex flex-col gap-space-xs" id="acc-benefits">
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span>
+<p class="font-body-md text-body-md text-on-surface-variant"><strong class="text-on-surface">Reconstrucción +94%:</strong> Incrementa la elasticidad cortical del cabello en procesos de decoloración nivel 9+.</p>
+</div>
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span>
+<p class="font-body-md text-body-md text-on-surface-variant"><strong class="text-on-surface">Compatibilidad Universal:</strong> Mezclable con tinturas ácidas, polvos decolorantes y tratamientos de queratina.</p>
+</div>
+<div class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span>
+<p class="font-body-md text-body-md text-on-surface-variant"><strong class="text-on-surface">Rentabilidad de Salón:</strong> Rinde entre 25 a 30 servicios intensivos por botella de 500ml.</p>
+</div>
+</div>
+</div>
+<!-- Item 3: Professional Usage -->
+<div class="rounded-xl bg-surface-container-lowest overflow-hidden shadow-sm">
+<button class="w-full p-space-md flex items-center justify-between text-left" onclick="toggleAccordion('acc-usage', 'icon-usage')" type="button">
+<span class="font-title-md text-title-md text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">science</span>
+          Modo de Uso Profesional
+        </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300" id="icon-usage">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md" id="acc-usage">
+<ol class="flex flex-col gap-space-xs text-on-surface-variant font-body-md text-body-md">
+<li class="flex items-start gap-space-xs">
+<span class="w-5 h-5 rounded-full bg-surface-container-high text-primary font-bold flex items-center justify-center text-[12px] flex-shrink-0 mt-0.5">1</span>
+<span>Lavar la fibra con Shampoo Clarificante Anti-residuos Lumina Pro y retirar exceso de humedad con toalla (70% seco).</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="w-5 h-5 rounded-full bg-surface-container-high text-primary font-bold flex items-center justify-center text-[12px] flex-shrink-0 mt-0.5">2</span>
+<span>Dosificar 15ml - 20ml de Plex Pro en un bol limpio. Aplicar mecha a mecha distribuyendo con peine de púas finas.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="w-5 h-5 rounded-full bg-surface-container-high text-primary font-bold flex items-center justify-center text-[12px] flex-shrink-0 mt-0.5">3</span>
+<span>Dejar actuar de 15 a 20 minutos con gorro térmico a 40°C o a temperatura ambiente. Enjuagar al 100% solo con agua tibia.</span>
+</li>
+</ol>
+</div>
+</div>
+<!-- Item 4: Active Ingredients -->
+<div class="rounded-xl bg-surface-container-lowest overflow-hidden shadow-sm">
+<button class="w-full p-space-md flex items-center justify-between text-left" onclick="toggleAccordion('acc-ingredients', 'icon-ingredients')" type="button">
+<span class="font-title-md text-title-md text-on-surface flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">spa</span>
+          Ingredientes Activos
+        </span>
+<span class="material-symbols-outlined text-on-surface-variant transition-transform duration-300" id="icon-ingredients">expand_more</span>
+</button>
+<div class="hidden px-space-md pb-space-md" id="acc-ingredients">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm">Bis-Aminopropyl Dimaleate (2.8%)</span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm">Aminoácidos de Seda Hidrolizada</span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm">Ácido Hialurónico Multimolecular</span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm">Pantenol Pro-Vitamina B5</span>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface font-body-sm text-body-sm">Ceramidas Biomiméticas A2</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Cross-sell / Complementary Routine Section -->
+<section class="mt-space-xl">
+<div class="px-margin-mobile flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Completa tu rutina de salón</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sinergia recomendada por educadores de marca</p>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">auto_awesome</span>
+</div>
+<!-- Horizontal scroll cards -->
+<div class="px-margin-mobile flex gap-space-sm overflow-x-auto pb-space-sm">
+<!-- Complementary Product 1 -->
+<div class="w-56 flex-shrink-0 p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-full h-36 rounded-lg bg-surface-container-low overflow-hidden relative mb-space-xs">
+<img alt="Shampoo Clarificante" class="w-full h-full object-cover" data-alt="Minimalist professional bottle of clarifying shampoo with clear pump dispenser on clean studio pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdhksBKI2xAaJ-lYWjM7HvX0o_Yr8qi2qdby4JeG9TnYlyZvJhnhjTSA2xx2MsaX7jWf2SzFMJbX3Q7CJwPgXNzzGtmhKxRuRwxhDkWxNpHAZsbM9-QCRmPAxaU6ZPMuFVhOJUOcgl5OB24-vic1outZj6qCzV4ilxtauf5ZKqX7W5_8Y-EE6j-3gADQZSMGMFqA9MIrw1Pee5Y7aERZEyNNhMvFVCmWcGEuL1duxQ"/>
+<span class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 font-label-sm text-label-sm text-primary">Paso 1</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Lumina Pro</span>
+<h4 class="font-title-md text-title-md text-on-surface line-clamp-1">Shampoo Clarificante 1L</h4>
+<p class="font-title-md text-title-md text-primary font-bold mt-1">$32.000 COP</p>
+</div>
+<button class="mt-space-sm w-full py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1 transition-colors" onclick="quickAddComplementary('Shampoo Clarificante')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Añadir</span>
+</button>
+</div>
+<!-- Complementary Product 2 -->
+<div class="w-56 flex-shrink-0 p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-full h-36 rounded-lg bg-surface-container-low overflow-hidden relative mb-space-xs">
+<img alt="Serum Sellador Térmico" class="w-full h-full object-cover" data-alt="Refined frosted glass bottle of thermal protection hair elixir with golden oil liquid inside, cosmetic photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIPJJrw8CVAY7WiclVny08auETkoiu6LKh6rZpBoArfPV8LseqljS-FyGu0_Uqp1d1AMZGZ8hNMjcdkaow0SvLAzQRu0hGKpD_Mvxes6why9IkOqp2ieIx5dpRTKcn94uxDbW09pGPUBeOBev085d4vMDEZmYcn-95zGpK-ebyoi_LMfXs2MpbUfXwfALVR4CZ8FgbmgeVNbqnyQ43KF-4PpCT3fBOWBtT43uCtILf"/>
+<span class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 font-label-sm text-label-sm text-secondary">Paso 3</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Lumina Pro</span>
+<h4 class="font-title-md text-title-md text-on-surface line-clamp-1">Sellador Térmico Shield</h4>
+<p class="font-title-md text-title-md text-primary font-bold mt-1">$28.900 COP</p>
+</div>
+<button class="mt-space-sm w-full py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1 transition-colors" onclick="quickAddComplementary('Sellador Térmico')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Añadir</span>
+</button>
+</div>
+<!-- Complementary Product 3 -->
+<div class="w-56 flex-shrink-0 p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-full h-36 rounded-lg bg-surface-container-low overflow-hidden relative mb-space-xs">
+<img alt="Kit Aplicador Profesional" class="w-full h-full object-cover" data-alt="Silicone professional hair salon application brush and mixing bowl set in matte lavender tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzPrBdRzsYqVTnAwqJ_74GsGa571pvcSaz0YCOS3Kg4xASD5kQJ3CZzCIUm_-yTVynuQJ7cxnw7XJqY_RQ9F4y58Mp1wIWp1EgT8rROLe1t2lTmZG72JsXXOAkNVTY-IiHtK78X3HnJWVPipurCLYvh1oOSr8_C8qYwNExwo_uqwc3kwkOgZ--09La32-5b_67C9pzDy6yJ06uy1WD3hYHFAVT3zxX9PrCJEpbW2To"/>
+<span class="absolute top-2 left-2 px-1.5 py-0.5 rounded bg-surface-container-lowest/90 font-label-sm text-label-sm text-tertiary">Accesorio</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Pro Tools</span>
+<h4 class="font-title-md text-title-md text-on-surface line-clamp-1">Bol + Pincel Graduado</h4>
+<p class="font-title-md text-title-md text-primary font-bold mt-1">$14.500 COP</p>
+</div>
+<button class="mt-space-sm w-full py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1 transition-colors" onclick="quickAddComplementary('Bol + Pincel Graduado')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Añadir</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Product state management
+  let currentQty = 1;
+  let currentMaxStock = 18;
+  let currentPriceStr = '$38.500 COP';
+  let isFavorited = false;
+
+  function showToast(message, icon = 'check_circle') {
+    const toast = document.getElementById('toast-feedback');
+    const toastText = document.getElementById('toast-text');
+    const toastIcon = document.getElementById('toast-icon');
+    if (!toast || !toastText) return;
+
+    toastText.textContent = message;
+    toastIcon.textContent = icon;
+    toast.classList.remove('opacity-0', 'translate-y-2');
+    toast.classList.add('opacity-100', 'translate-y-0');
+
+    setTimeout(() => {
+      toast.classList.remove('opacity-100', 'translate-y-0');
+      toast.classList.add('opacity-0', 'translate-y-2');
+    }, 2400);
+  }
+
+  // Favorite button toggle
+  const favBtn = document.getElementById('btn-fav');
+  const favIcon = document.getElementById('fav-icon');
+  if (favBtn && favIcon) {
+    favBtn.addEventListener('click', () => {
+      isFavorited = !isFavorited;
+      if (isFavorited) {
+        favIcon.textContent = 'favorite';
+        favIcon.style.fontVariationSettings = "'FILL' 1";
+        favIcon.classList.add('text-error');
+        showToast('Guardado en tus favoritos B2B', 'favorite');
+      } else {
+        favIcon.textContent = 'favorite_border';
+        favIcon.style.fontVariationSettings = "'FILL' 0";
+        favIcon.classList.remove('text-error');
+        showToast('Eliminado de tus favoritos', 'heart_broken');
+      }
+    });
+  }
+
+  // Share functionality
+  const shareBtn = document.getElementById('btn-share');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'Tratamiento Plex Pro Lumina',
+            text: 'Mira este tratamiento capilar profesional con 30% off B2B en Lumina Pro Beauty.',
+            url: window.location.href
+          });
+        } catch (err) {
+          // Fallback if dismissed
+        }
+      } else {
+        showToast('Enlace copiado al portapapeles', 'link');
+      }
+    });
+  }
+
+  // Interactive gallery selection
+  function setMainImage(index, url, altText) {
+    const img = document.getElementById('active-gallery-img');
+    const thumbButtons = document.querySelectorAll('.thumb-btn');
+
+    if (img) {
+      img.classList.add('opacity-60');
+      setTimeout(() => {
+        img.alt = altText;
+        img.classList.remove('opacity-60');
+      }, 150);
+    }
+
+    thumbButtons.forEach((btn, i) => {
+      if (i === index) {
+        btn.classList.add('ring-2', 'ring-primary', 'ring-offset-2');
+      } else {
+        btn.classList.remove('ring-2', 'ring-primary', 'ring-offset-2');
+      }
+    });
+  }
+
+  // Variant Switcher (250ml, 500ml, 1000ml)
+  function selectVariant(buttonEl, size, price, retailPrice, stock, stockLabel) {
+    const allButtons = document.querySelectorAll('.variant-btn');
+    allButtons.forEach(btn => {
+      btn.className = 'variant-btn p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high text-center transition-all flex flex-col items-center gap-0.5';
+      const label = btn.querySelector('span:first-child');
+      if (label) label.className = 'font-label-md text-label-md text-on-surface';
+    });
+
+    buttonEl.className = 'variant-btn p-space-sm rounded-lg bg-primary-fixed text-on-primary-fixed text-center transition-all flex flex-col items-center gap-0.5 shadow-sm';
+    const activeLabel = buttonEl.querySelector('span:first-child');
+    if (activeLabel) activeLabel.className = 'font-label-md text-label-md font-bold';
+
+    // Update labels and prices
+    document.getElementById('selected-size-label').textContent = size + (size === '1000ml' ? ' Master Salón' : size === '500ml' ? ' Profesional' : ' Muestra');
+    document.getElementById('display-price').textContent = price;
+    document.getElementById('display-retail-price').textContent = retailPrice;
+    currentPriceStr = price;
+
+    // Update stock limits & state indicators
+    currentMaxStock = stock;
+    const stockStatusText = document.getElementById('stock-status-text');
+    const stockCounterBadge = document.getElementById('stock-counter-badge');
+    const maxAllowedText = document.getElementById('max-allowed-text');
+
+    if (stockStatusText && stockCounterBadge) {
+      stockCounterBadge.textContent = stock + ' unidades';
+      maxAllowedText.textContent = stock;
+
+      if (stock <= 5) {
+        stockStatusText.textContent = 'Quedan pocas unidades';
+        stockStatusText.className = 'font-label-md text-label-md text-tertiary-container uppercase tracking-wide';
+      } else {
+        stockStatusText.textContent = 'DISPONIBLE';
+        stockStatusText.className = 'font-label-md text-label-md text-on-secondary-container uppercase tracking-wide';
+      }
+    }
+
+    // Reset qty if current exceeds new stock
+    if (currentQty > currentMaxStock) {
+      currentQty = currentMaxStock;
+      document.getElementById('qty-input').textContent = currentQty;
+    }
+
+    updateCartButtonText();
+    updateWhatsAppLink(size);
+  }
+
+  // Stepper adjustments with stock boundary check
+  function adjustQty(delta) {
+    const nextVal = currentQty + delta;
+    if (nextVal >= 1 && nextVal <= currentMaxStock) {
+      currentQty = nextVal;
+      document.getElementById('qty-input').textContent = currentQty;
+      updateCartButtonText();
+    } else if (nextVal > currentMaxStock) {
+      showToast(`Solo quedan ${currentMaxStock} unidades disponibles`, 'inventory_2');
+    }
+  }
+
+  function updateCartButtonText() {
+    const btnLabel = document.getElementById('btn-cart-label');
+    if (btnLabel) {
+      btnLabel.textContent = `Agregar al Carrito (${currentQty}) • ${currentPriceStr}`;
+    }
+  }
+
+  function updateWhatsAppLink(size) {
+    const waLink = document.getElementById('btn-whatsapp');
+    if (waLink) {
+      const msg = encodeURIComponent(`Hola Lumina Pro, deseo comprar ${currentQty} unidad(es) del Tratamiento Plex Pro de ${size} al precio mayorista de ${currentPriceStr}.`);
+      waLink.href = `https://wa.me/573000000000?text=${msg}`;
+    }
+  }
+
+  function handleAddToCart() {
+    const btn = document.getElementById('btn-add-cart');
+    btn.classList.add('bg-secondary', 'text-on-secondary');
+    showToast(`¡Añadido! ${currentQty} unidad(es) de Plex Pro al pedido`, 'shopping_bag');
+    setTimeout(() => {
+      btn.classList.remove('bg-secondary', 'text-on-secondary');
+      btn.classList.add('bg-primary', 'text-on-primary');
+    }, 1000);
+  }
+
+  function quickAddComplementary(name) {
+    showToast(`${name} agregado a tu cotización`, 'check_circle');
+  }
+
+  // Accordion drawer toggle
+  function toggleAccordion(contentId, iconId) {
+    const content = document.getElementById(contentId);
+    const icon = document.getElementById(iconId);
+    if (!content || !icon) return;
+
+    if (content.classList.contains('hidden')) {
+      content.classList.remove('hidden');
+      icon.style.transform = 'rotate(180deg)';
+    } else {
+      content.classList.add('hidden');
+      icon.style.transform = 'rotate(0deg)';
+    }
+  }
+</script></main></body></html>

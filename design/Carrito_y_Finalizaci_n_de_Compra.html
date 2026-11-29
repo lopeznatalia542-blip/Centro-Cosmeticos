@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#faf8ff;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'inverse-on-surface': '#eef0ff', 'surface-container-low': '#f2f3ff', 'surface-container-high': '#e2e7ff', 'surface-bright': '#faf8ff', 'secondary-fixed-dim': '#91db2a', 'inverse-surface': '#283044', 'inverse-primary': '#d0bcff', 'outline-variant': '#cbc3d7', 'on-secondary-container': '#457000', 'tertiary-container': '#a76500', 'error': '#ba1a1a', 'on-tertiary-fixed': '#2c1700', 'surface-tint': '#6d3bd7', 'on-primary-container': '#fffbff', 'on-error-container': '#93000a', 'on-secondary-fixed': '#102000', 'on-tertiary-fixed-variant': '#673d00', 'background': '#faf8ff', 'surface-container-lowest': '#ffffff', 'surface-variant': '#dae2fd', 'tertiary-fixed-dim': '#ffb869', 'primary-fixed': '#e9ddff', 'on-tertiary-container': '#fffbff', 'on-secondary-fixed-variant': '#304f00', 'surface': '#faf8ff', 'error-container': '#ffdad6', 'on-error': '#ffffff', 'on-surface-variant': '#494454', 'on-primary-fixed-variant': '#5516be', 'surface-dim': '#d2d9f4', 'secondary-container': '#acf847', 'primary': '#6b38d4', 'tertiary-fixed': '#ffdcbb', 'on-secondary': '#ffffff', 'on-tertiary': '#ffffff', 'tertiary': '#855000', 'surface-container-highest': '#dae2fd', 'surface-container': '#eaedff', 'on-primary-fixed': '#23005c', 'secondary': '#416900', 'on-surface': '#131b2e', 'primary-fixed-dim': '#d0bcff', 'secondary-fixed': '#acf847', 'outline': '#7b7486', 'on-background': '#131b2e', 'primary-container': '#8455ef', 'on-primary': '#ffffff' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-xl': '2.5rem', 'gutter-mobile': '0.75rem', 'space-sm': '0.5rem', 'space-md': '1rem', 'space-lg': '1.5rem', 'margin': '3rem', 'margin-mobile': '1rem', 'gutter': '1.5rem', 'space-xs': '0.25rem' }, fontFamily: { 'display-lg': ['Epilogue'], 'display-lg-mobile': ['Epilogue'], 'title-md': ['Plus Jakarta Sans'], 'headline-md': ['Epilogue'], 'headline-lg-mobile': ['Epilogue'], 'label-md': ['Plus Jakarta Sans'], 'label-sm': ['Plus Jakarta Sans'], 'title-lg': ['Plus Jakarta Sans'], 'body-md': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'], 'headline-sm': ['Epilogue'], 'body-sm': ['Plus Jakarta Sans'], 'headline-lg': ['Epilogue'] }, fontSize: { 'display-lg': ['3.5rem', { lineHeight: '4rem', letterSpacing: '-0.03em', fontWeight: '600' }], 'display-lg-mobile': ['2.25rem', { lineHeight: '2.75rem', letterSpacing: '-0.02em', fontWeight: '600' }], 'title-md': ['1rem', { lineHeight: '1.5rem', letterSpacing: '0.01em', fontWeight: '600' }], 'headline-md': ['1.5rem', { lineHeight: '2rem', letterSpacing: '-0.01em', fontWeight: '600' }], 'headline-lg-mobile': ['1.75rem', { lineHeight: '2.25rem', letterSpacing: '-0.01em', fontWeight: '600' }], 'label-md': ['0.75rem', { lineHeight: '1rem', letterSpacing: '0.06em', fontWeight: '700' }], 'label-sm': ['0.6875rem', { lineHeight: '0.875rem', letterSpacing: '0.08em', fontWeight: '700' }], 'title-lg': ['1.125rem', { lineHeight: '1.5rem', letterSpacing: '0em', fontWeight: '600' }], 'body-md': ['0.9375rem', { lineHeight: '1.5rem', letterSpacing: '0.01em', fontWeight: '400' }], 'body-lg': ['1.125rem', { lineHeight: '1.75rem', letterSpacing: '0em', fontWeight: '400' }], 'headline-sm': ['1.25rem', { lineHeight: '1.75rem', letterSpacing: '0em', fontWeight: '600' }], 'body-sm': ['0.8125rem', { lineHeight: '1.25rem', letterSpacing: '0.01em', fontWeight: '400' }], 'headline-lg': ['2.25rem', { lineHeight: '2.75rem', letterSpacing: '-0.02em', fontWeight: '600' }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-shrink-0"><img alt="Lumina Pro Beauty Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrD2RUeBY07Mk-n0n9AiOV8DGJX2pgPsxftRyLGpnWOdt7lH6KmbIvH-aorC2Fb_Cxwkq2eGxPozC1ywOcx_nh8jK2ilrSFqkMKPxoTXsz3We6NOk3c8ERs-FR-wYin2B7QpKNtVJjP0SoEwdFwWWNBAA432YMXL5xwHk0ZLvw3w_w7UhjDUQs_1FY5zUU0CRJ1ikfDrQgHIjTs8ssQpIl4ZNzyggrxz9wdc1_TD-zaa"/><span class="font-title-md text-title-md text-on-surface truncate hidden xs:inline">Lumina Pro</span><span class="font-label-md text-label-md text-outline uppercase tracking-wider hidden sm:inline">| Carrito</span></div><div class="flex items-center justify-end gap-space-xs flex-1"><button aria-label="Buscar productos" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button><a aria-label="Carrito de compras" class="w-11 h-11 relative flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors" data-path="carrito" href="#"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1.5 right-1.5 min-w-[18px] h-[18px] px-1 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold rounded-full flex items-center justify-center ring-2 ring-surface">3</span></a><div class="w-11 h-11 flex items-center justify-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo11HBnc-RBse21qqPUUYKIexva-h-Jh6ia8v9gOTz5k8BIDE2HjE354efpt4JODQ-cIG-UjP1t3Kt9Ytn6M-Tz3IT71Olsnp5p2H6bSfEXiZ-QjKl3jJmBrCcZT5SSK2IRGRlM0lyGCvHO2FuH9dK-mn2MCF5s3s2uT282DT2x23wpAL1xvrJfPs6MK79qTM5A_Lq7tYxmT8zmPfuGrPjg8EZW-7b0czq2ylZvnqE"/></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-10" id="lumina-checkout-app">
+<!-- Stepper Indicator -->
+<section class="px-gutter-mobile pt-space-sm pb-space-md">
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between relative">
+<div class="absolute left-6 right-6 top-1/2 -translate-y-1/2 h-0.5 bg-surface-container-highest z-0"></div>
+<div class="absolute left-6 w-1/2 top-1/2 -translate-y-1/2 h-0.5 bg-primary z-0 transition-all duration-300" id="step-progress-bar"></div>
+<!-- Step 1: Active -->
+<div class="relative z-10 flex flex-col items-center gap-1">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md shadow-md ring-4 ring-surface-container-low">
+<span class="material-symbols-outlined text-[18px]">shopping_bag</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">1. Bolsa</span>
+</div>
+<!-- Step 2: Current In-Progress -->
+<div class="relative z-10 flex flex-col items-center gap-1">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-md text-label-md ring-4 ring-surface-container-low">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">2. Entrega</span>
+</div>
+<!-- Step 3: Pending -->
+<div class="relative z-10 flex flex-col items-center gap-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-label-md text-label-md ring-4 ring-surface-container-low">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3. Cierre</span>
+</div>
+</div>
+</div>
+</section>
+<!-- B2B Wholesale Tier Banner (Moments of Delight & Scarcity) -->
+<section class="px-gutter-mobile mb-space-md">
+<div class="bg-secondary-container text-on-secondary-container rounded-xl p-space-md flex items-center gap-space-sm shadow-sm">
+<div class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="font-label-md text-label-md uppercase tracking-wider bg-on-secondary-container text-secondary-container px-2 py-0.5 rounded-full">Escala B2B Pro</span>
+<span class="font-title-md text-title-md font-bold">15% Dto. Mayorista Aplicado</span>
+</div>
+<p class="font-body-sm text-body-sm opacity-90 truncate">¡Has superado el pedido mínimo de $120.000 COP!</p>
+</div>
+</div>
+</section>
+<!-- Product List Section -->
+<section class="px-gutter-mobile flex flex-col gap-space-sm mb-space-lg">
+<div class="flex items-center justify-between px-space-xs">
+<h2 class="font-title-lg text-title-lg text-on-surface">Artículos en pedido (<span id="cart-item-count">3</span>)</h2>
+<span class="font-label-md text-label-md text-primary font-semibold uppercase">Precios Salon Pro</span>
+</div>
+<!-- Product Item 1 -->
+<div class="cart-item bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm transition-all duration-200" data-id="item-plex" data-price="38500" data-stock="6">
+<div class="flex gap-space-sm">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="A sleek white salon-grade bottle of Plex Pro hair treatment with elegant violet foil typography against a clean minimalist studio background, soft daylight reflections, professional cosmetic product styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUt2RpfCJ313KrAM451AQrY-ekxICD0958ux-6dim5nE4qfcA6zT4rMCDeWhY3Y8Mx4mA1nc5CnV6vyVqILx0RW10cEQuGMNye1s0Ze8dNENB_yjU1CgyOzAozTonjJc4AUv0cp_WPbknLxBnuFxlUAdTQ48hSaPlnCXqctf3C73hnmjRtWsWH6XIELmIsWK1jdWxntzgoLPnE4u7jg6MOTxKvc4rVR30ErsOzKzPV"/>
+<span class="absolute bottom-1 left-1 bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded">Capilar</span>
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div class="flex items-start justify-between gap-1">
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Lumina Lab</span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">Tratamiento Plex Pro 500ml</h3>
+</div>
+<button class="btn-delete text-outline hover:text-error transition-colors p-1" data-target="item-plex" title="Eliminar producto" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-on-surface item-total-price">$77.000 COP</span>
+<span class="font-body-sm text-body-sm text-outline">($38.500 c/u)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-1.5 bg-surface-container-low rounded-lg p-1">
+<button class="btn-qty-minus w-7 h-7 rounded-md bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" data-target="item-plex" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="qty-display font-title-md text-title-md px-2 text-on-surface" data-target="item-plex">2</span>
+<button class="btn-qty-plus w-7 h-7 rounded-md bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" data-target="item-plex" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<span class="stock-warning font-label-sm text-label-sm text-tertiary-container hidden">Máx. 6 unidades disp.</span>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="cart-item bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm transition-all duration-200" data-id="item-uvlamp" data-price="64500" data-stock="3">
+<div class="flex gap-space-sm">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="High tech professional 48W dual UV LED nail lamp in pearl white and matte lilac casing, lit with subtle interior violet luminescence, clean beauty tech aesthetic on glossy acrylic surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH5QpBBSdHvDdqlvkPmYzCBhhZzDq_zkK-NOYkmiFpgU-2OV5koJF_C92O0MQW7iA6iVndwwrv7YZFOva286iWVBZQAV3sbVIs0tVamcB9JgDQ-2i63wvQx0LBpXQuvosMVoXFOoQIA5yX1YULVws4Zp0m9lvrxPFyMC0LNJWTvjCaT5hnbEfxIey8Zg1j11BSXq2DdCGXMnVkpRljXvs6B3-RHn-jddLZqn_jJd0o"/>
+<span class="absolute bottom-1 left-1 bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded">Equipos</span>
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div class="flex items-start justify-between gap-1">
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">KeraTech Pro</span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">Lámpara UV/LED Dual Pro 48W</h3>
+</div>
+<button class="btn-delete text-outline hover:text-error transition-colors p-1" data-target="item-uvlamp" title="Eliminar producto" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-on-surface item-total-price">$64.500 COP</span>
+<span class="font-body-sm text-body-sm text-outline">($64.500 c/u)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-1.5 bg-surface-container-low rounded-lg p-1">
+<button class="btn-qty-minus w-7 h-7 rounded-md bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" data-target="item-uvlamp" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="qty-display font-title-md text-title-md px-2 text-on-surface" data-target="item-uvlamp">1</span>
+<button class="btn-qty-plus w-7 h-7 rounded-md bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" data-target="item-uvlamp" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<span class="stock-warning font-label-sm text-label-sm text-tertiary-container hidden">Máx. 3 unidades disp.</span>
+</div>
+</div>
+<!-- Product Item 3 -->
+<div class="cart-item bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm transition-all duration-200" data-id="item-serum" data-price="18700" data-stock="4">
+<div class="flex gap-space-sm">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container flex-shrink-0 relative">
+<img class="w-full h-full object-cover" data-alt="Glass amber dropper vial containing peptide eyelash growth serum, fine golden lettering, surrounded by delicate fresh lavender petals on clean marble backdrop, studio lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClF4Jm8EVO_ksYQBp3NOlp2f0pfE4CUNIxu7_ECvZ0A5t5DWdq_6q87TLuGUGHQOMljDm-GNjTx-4bJyCMRHzXsZPn0rcEFqy4VTYj2MVESbYA1WxJp1OAsdsDSsjS-FzODT-Qmd08omakgYKpqsZBAWv1dEoHjWmAG4Qm5_kAK8UfNhtQK4SEDMqLgvWYmwy-Ve8ogxwUke2I-Snn5ZW0GQ_mTbV5ycT3w28-Tjri"/>
+<span class="absolute bottom-1 left-1 bg-surface-container-lowest/90 backdrop-blur-sm text-primary font-label-sm text-label-sm px-1.5 py-0.5 rounded">Mirada</span>
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div class="flex items-start justify-between gap-1">
+<div class="min-w-0">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">DermaLash</span>
+<h3 class="font-title-md text-title-md text-on-surface truncate">Sérum Crecimiento Pestañas</h3>
+</div>
+<button class="btn-delete text-outline hover:text-error transition-colors p-1" data-target="item-serum" title="Eliminar producto" type="button">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-on-surface item-total-price">$18.700 COP</span>
+<span class="font-body-sm text-body-sm text-outline">($18.700 c/u)</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs">
+<div class="flex items-center gap-1.5 bg-surface-container-low rounded-lg p-1">
+<button class="btn-qty-minus w-7 h-7 rounded-md bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" data-target="item-serum" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="qty-display font-title-md text-title-md px-2 text-on-surface" data-target="item-serum">1</span>
+<button class="btn-qty-plus w-7 h-7 rounded-md bg-surface-container-lowest text-on-surface flex items-center justify-center hover:bg-surface-variant transition-colors" data-target="item-serum" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<span class="stock-warning font-label-sm text-label-sm text-tertiary-container hidden">Máx. 4 unidades disp.</span>
+</div>
+</div>
+</section>
+<!-- Shipping and Customer Form -->
+<section class="px-gutter-mobile mb-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center gap-2 mb-space-md">
+<div class="w-8 h-8 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">pin_drop</span>
+</div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">Datos de Entrega &amp; Cliente</h2>
+<p class="font-body-sm text-body-sm text-outline">Para facturación mayorista y despacho seguro</p>
+</div>
+</div>
+<form class="flex flex-col gap-space-sm" id="checkout-form" onsubmit="return false;">
+<!-- Nombre Completo -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Nombre del Profesional / Negocio</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg py-2.5 px-3 pl-9 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary" id="cust-name" placeholder="Ej: Marcela Gómez / Spa Glow" required="" type="text" value="Estudio Sofía Martínez"/>
+<span class="material-symbols-outlined text-[18px] text-outline absolute left-2.5 top-3">person</span>
+</div>
+</div>
+<!-- Celular WhatsApp -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Celular / WhatsApp (Confirmación inmediata)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg py-2.5 px-3 pl-9 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary" id="cust-phone" placeholder="Ej: +57 300 123 4567" required="" type="tel" value="+57 312 849 2011"/>
+<span class="material-symbols-outlined text-[18px] text-outline absolute left-2.5 top-3">call</span>
+</div>
+</div>
+<!-- Ciudad y Departamento -->
+<div class="grid grid-cols-2 gap-space-xs">
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Ciudad</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg py-2.5 px-3 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary" id="cust-city" placeholder="Ej: Bogotá" required="" type="text" value="Medellín"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Departamento</label>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg py-2.5 px-3 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary" id="cust-dept" placeholder="Ej: Cundinamarca" required="" type="text" value="Antioquia"/>
+</div>
+</div>
+<!-- Dirección -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Dirección de entrega</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg py-2.5 px-3 pl-9 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary" id="cust-address" placeholder="Calle, Carrera, Edificio o Local" required="" type="text" value="Cra 43A # 18 Sur - 45, Local 202"/>
+<span class="material-symbols-outlined text-[18px] text-outline absolute left-2.5 top-3">home_pin</span>
+</div>
+</div>
+<!-- Email -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Correo electrónico (Factura electrónica DIAN)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg py-2.5 px-3 pl-9 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary" id="cust-email" placeholder="tu-correo@ejemplo.com" required="" type="email" value="contacto@sofiamartinezbeauty.com"/>
+<span class="material-symbols-outlined text-[18px] text-outline absolute left-2.5 top-3">mail</span>
+</div>
+</div>
+<!-- Observaciones -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1">Instrucciones para transportadora (Opcional)</label>
+<textarea class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg py-2 px-3 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary resize-none" id="cust-notes" placeholder="Ej: Recibe en recepción del centro comercial / Salón de belleza Piso 2" rows="2">Timbrar en portería de la torre médica. Preguntar por Sofía.</textarea>
+</div>
+</form>
+</div>
+</section>
+<!-- Economic Breakdown (Summary) -->
+<section class="px-gutter-mobile mb-space-lg">
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-space-sm flex items-center justify-between">
+<span>Resumen Financiero</span>
+<span class="material-symbols-outlined text-outline">receipt</span>
+</h3>
+<div class="flex flex-col gap-2 pt-2">
+<div class="flex items-center justify-between text-on-surface-variant font-body-md text-body-md">
+<span>Subtotal catálogo</span>
+<span class="font-semibold text-on-surface" id="summary-subtotal">$160.200 COP</span>
+</div>
+<div class="flex items-center justify-between text-secondary font-body-md text-body-md">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">loyalty</span>
+            Descuento Mayorista (15%)
+          </span>
+<span class="font-semibold" id="summary-discount">-$24.030 COP</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-body-md text-body-md">
+<span class="flex items-center gap-1">
+<span>Costo de Envío Nacional</span>
+<span class="bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm px-1.5 py-0.5 rounded">Urbano</span>
+</span>
+<span class="font-semibold text-secondary" id="summary-shipping">¡GRATIS!</span>
+</div>
+<div class="h-px bg-surface-container my-1"></div>
+<div class="flex items-baseline justify-between pt-1">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface block">Total Liquidado</span>
+<span class="font-label-sm text-label-sm text-outline">Incluye IVA y retenciones</span>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md text-primary font-bold block" id="summary-total">$136.170 COP</span>
+<span class="font-label-sm text-label-sm text-secondary-container bg-on-secondary-container px-2 py-0.5 rounded-full inline-block mt-0.5">Ahorras $24.030</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Checkout & Payment Channels -->
+<section class="px-gutter-mobile flex flex-col gap-space-md">
+<!-- WhatsApp Fast Checkout Button -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<div class="flex items-center gap-2 mb-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<h3 class="font-title-md text-title-md text-on-surface">Vía Rápida con Asesor Comercial</h3>
+</div>
+<p class="font-body-sm text-body-sm text-outline mb-space-md">
+        Envía tu pedido desglosado con 1 clic al equipo de despacho de Lumina Pro en WhatsApp para agilizar pago contra-entrega o crédito comercial.
+      </p>
+<button class="w-full bg-secondary-container hover:bg-secondary-fixed-dim text-on-secondary-container font-title-md text-title-md py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]" id="btn-whatsapp-checkout" type="button">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+<span class="font-bold">Pedir y Enviar por WhatsApp</span>
+</button>
+</div>
+<!-- Alternative Digital Payment Methods -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm">
+<h3 class="font-title-md text-title-md text-on-surface mb-1">O Paga en Línea Inmediatamente</h3>
+<p class="font-body-sm text-body-sm text-outline mb-space-md">Transacción cifrada y confirmación en tiempo real</p>
+<div class="grid grid-cols-1 gap-2.5" id="payment-methods-selector">
+<!-- Option 1: PSE / Bancolombia -->
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input checked="" class="accent-primary w-4 h-4" name="payment_choice" type="radio" value="transfer"/>
+<div>
+<span class="font-title-md text-title-md text-on-surface block">Transferencia Bancolombia / Nequi / PSE</span>
+<span class="font-body-sm text-body-sm text-outline">Sin comisiones adicionales</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[24px]">account_balance</span>
+</label>
+<!-- Option 2: Credit/Debit Cards -->
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input class="accent-primary w-4 h-4" name="payment_choice" type="radio" value="cards"/>
+<div>
+<span class="font-title-md text-title-md text-on-surface block">Tarjetas de Crédito / Débito</span>
+<span class="font-body-sm text-body-sm text-outline">Hasta 6 cuotas para cuentas B2B</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[24px]">credit_card</span>
+</label>
+<!-- Option 3: Mercado Pago -->
+<label class="flex items-center justify-between p-3 rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors">
+<div class="flex items-center gap-3">
+<input class="accent-primary w-4 h-4" name="payment_choice" type="radio" value="mercadopago"/>
+<div>
+<span class="font-title-md text-title-md text-on-surface block">Mercado Pago Colombia</span>
+<span class="font-body-sm text-body-sm text-outline">Saldo en cuenta, PSE o Efecty</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[24px]">account_balance_wallet</span>
+</label>
+</div>
+<button class="w-full mt-space-md bg-primary hover:bg-primary-container text-on-primary font-title-md text-title-md py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]" id="btn-pay-online" type="button">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span>Continuar al Pago Digital Seguro</span>
+</button>
+<!-- Trust Badges -->
+<div class="mt-space-md pt-space-xs flex items-center justify-center gap-4 text-outline text-body-sm font-body-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">shield</span> SSL 256-bit</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">verified</span> B2B Seguro</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">local_shipping</span> Envíos Nacionales</span>
+</div>
+</div>
+</section>
+<!-- Interactive Client-side Script -->
+<script>
+    (function initLuminaCheckout() {
+      const items = {
+        'item-plex': { name: 'Tratamiento Plex Pro 500ml', brand: 'Lumina Lab', price: 38500, qty: 2, stock: 6 },
+        'item-uvlamp': { name: 'Lámpara UV/LED Dual Pro 48W', brand: 'KeraTech Pro', price: 64500, qty: 1, stock: 3 },
+        'item-serum': { name: 'Sérum Crecimiento Pestañas', brand: 'DermaLash', price: 18700, qty: 1, stock: 4 }
+      };
+
+      const formatCOP = (num) => '$' + num.toLocaleString('es-CO') + ' COP';
+
+      function updateEconomicTotals() {
+        let subtotal = 0;
+        let activeItems = 0;
+
+        for (const key in items) {
+          const item = items[key];
+          if (item.qty > 0) {
+            subtotal += item.price * item.qty;
+            activeItems += 1;
+          }
+        }
+
+        const discountRate = subtotal >= 100000 ? 0.15 : 0.0;
+        const discountVal = Math.round(subtotal * discountRate);
+        const total = subtotal - discountVal;
+
+        const elSubtotal = document.getElementById('summary-subtotal');
+        const elDiscount = document.getElementById('summary-discount');
+        const elTotal = document.getElementById('summary-total');
+        const elCount = document.getElementById('cart-item-count');
+
+        if (elSubtotal) elSubtotal.textContent = formatCOP(subtotal);
+        if (elDiscount) elDiscount.textContent = '-' + formatCOP(discountVal);
+        if (elTotal) elTotal.textContent = formatCOP(total);
+        if (elCount) elCount.textContent = activeItems;
+      }
+
+      function setupItemControls() {
+        document.querySelectorAll('.btn-qty-plus').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const targetId = btn.getAttribute('data-target');
+            const item = items[targetId];
+            if (!item) return;
+
+            const card = document.querySelector(`.cart-item[data-id="${targetId}"]`);
+            const warning = card ? card.querySelector('.stock-warning') : null;
+
+            if (item.qty < item.stock) {
+              item.qty += 1;
+              if (warning) warning.classList.add('hidden');
+            } else {
+              if (warning) {
+                warning.classList.remove('hidden');
+                warning.classList.add('animate-pulse');
+              }
+            }
+
+            const qtyEl = card ? card.querySelector('.qty-display') : null;
+            const priceEl = card ? card.querySelector('.item-total-price') : null;
+            if (qtyEl) qtyEl.textContent = item.qty;
+            if (priceEl) priceEl.textContent = formatCOP(item.price * item.qty);
+            updateEconomicTotals();
+          });
+        });
+
+        document.querySelectorAll('.btn-qty-minus').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const targetId = btn.getAttribute('data-target');
+            const item = items[targetId];
+            if (!item) return;
+
+            const card = document.querySelector(`.cart-item[data-id="${targetId}"]`);
+            const warning = card ? card.querySelector('.stock-warning') : null;
+
+            if (item.qty > 1) {
+              item.qty -= 1;
+              if (warning) warning.classList.add('hidden');
+            }
+
+            const qtyEl = card ? card.querySelector('.qty-display') : null;
+            const priceEl = card ? card.querySelector('.item-total-price') : null;
+            if (qtyEl) qtyEl.textContent = item.qty;
+            if (priceEl) priceEl.textContent = formatCOP(item.price * item.qty);
+            updateEconomicTotals();
+          });
+        });
+
+        document.querySelectorAll('.btn-delete').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const targetId = btn.getAttribute('data-target');
+            const card = document.querySelector(`.cart-item[data-id="${targetId}"]`);
+            if (card && items[targetId]) {
+              card.style.opacity = '0';
+              card.style.transform = 'translateX(20px)';
+              setTimeout(() => {
+                card.remove();
+                delete items[targetId];
+                updateEconomicTotals();
+              }, 200);
+            }
+          });
+        });
+      }
+
+      function setupWhatsAppCheckout() {
+        const btn = document.getElementById('btn-whatsapp-checkout');
+        if (!btn) return;
+
+        btn.addEventListener('click', () => {
+          const name = document.getElementById('cust-name')?.value || 'Cliente Lumina';
+          const phone = document.getElementById('cust-phone')?.value || '';
+          const city = document.getElementById('cust-city')?.value || '';
+          const dept = document.getElementById('cust-dept')?.value || '';
+          const address = document.getElementById('cust-address')?.value || '';
+          const notes = document.getElementById('cust-notes')?.value || 'Ninguna';
+
+          let message = `*SOLICITUD DE PEDIDO MAYORISTA - LUMINA PRO BEAUTY*\n\n`;
+          message += `*Cliente:* ${name}\n`;
+          message += `*Teléfono:* ${phone}\n`;
+          message += `*Destino:* ${city}, ${dept}\n`;
+          message += `*Dirección:* ${address}\n`;
+          message += `*Notas:* ${notes}\n\n`;
+          message += `*PRODUCTOS SOLICITADOS:*\n`;
+
+          let subtotal = 0;
+          for (const key in items) {
+            const it = items[key];
+            const lineTotal = it.price * it.qty;
+            subtotal += lineTotal;
+            message += `• ${it.qty}x ${it.name} - ${formatCOP(lineTotal)}\n`;
+          }
+
+          const discount = Math.round(subtotal * 0.15);
+          const total = subtotal - discount;
+
+          message += `\n*Subtotal:* ${formatCOP(subtotal)}\n`;
+          message += `*Descuento B2B (15%):* -${formatCOP(discount)}\n`;
+          message += `*Envío Nacional:* ¡GRATIS!\n`;
+          message += `*TOTAL A CANCELAR:* ${formatCOP(total)}\n\n`;
+          message += `_Quedo atento(a) a la confirmación de despacho y link de pago bancario._`;
+
+          const encoded = encodeURIComponent(message);
+          const waUrl = `https://wa.me/573000000000?text=${encoded}`;
+          window.open(waUrl, '_blank');
+        });
+      }
+
+      function setupOnlinePay() {
+        const btn = document.getElementById('btn-pay-online');
+        if (!btn) return;
+
+        btn.addEventListener('click', () => {
+          const selectedMethod = document.querySelector('input[name="payment_choice"]:checked')?.value || 'digital';
+          const originalText = btn.innerHTML;
+          btn.innerHTML = `<span class="material-symbols-outlined text-[20px] animate-spin">refresh</span> <span>Conectando Pasarela Segura...</span>`;
+          btn.disabled = true;
+
+          setTimeout(() => {
+            alert(`Conectando con la pasarela segura (${selectedMethod.toUpperCase()}). Redirigiendo a autenticación bancaria...`);
+            btn.innerHTML = originalText;
+            btn.disabled = false;
+          }, 1200);
+        });
+      }
+
+      setupItemControls();
+      setupWhatsAppCheckout();
+      setupOnlinePay();
+    })();
+  </script>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(107,56,212,0.06)]" data-active-classes="text-primary font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant transition-colors" data-path="inicio" href="#"><span class="material-symbols-outlined text-[24px]">storefront</span><span class="font-label-sm text-label-sm mt-0.5">Tienda</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant transition-colors" data-path="catalogo" href="#"><span class="material-symbols-outlined text-[24px]">category</span><span class="font-label-sm text-label-sm mt-0.5">Catálogo</span></a><a aria-current="page" class="flex flex-col items-center justify-center w-14 h-14 rounded-xl transition-colors relative text-primary font-semibold" data-path="carrito" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="font-label-sm text-label-sm mt-0.5">Carrito</span><span class="absolute top-1.5 right-3 w-2 h-2 bg-secondary-container rounded-full"></span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant transition-colors" data-path="pedidos" href="#"><span class="material-symbols-outlined text-[24px]">receipt_long</span><span class="font-label-sm text-label-sm mt-0.5">Pedidos</span></a><a class="flex flex-col items-center justify-center w-14 h-14 rounded-xl text-on-surface-variant transition-colors" data-path="panel-admin" href="#"><span class="material-symbols-outlined text-[24px]">dashboard</span><span class="font-label-sm text-label-sm mt-0.5">Admin</span></a></div></nav></body></html>
